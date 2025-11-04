@@ -1,0 +1,3 @@
+<resources>
+    <attr name="textColorHint" format="color" />
+</resources>

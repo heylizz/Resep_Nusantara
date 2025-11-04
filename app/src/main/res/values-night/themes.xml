@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.ResepNusantara" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Warna gelap -->
+        <item name="colorPrimary">#E0806D</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:windowBackground">#121212</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="colorSurface">@color/black</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="textColorHint">@color/white</item>
+    </style>
+</resources>

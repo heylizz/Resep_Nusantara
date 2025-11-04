@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="80dp"
+    android:viewportWidth="360"
+    android:viewportHeight="80">
+
+    <!-- Warna putih gelombang -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M0,40
+            C90,90 270,-10 360,40
+            L360,80
+            L0,80
+            Z" />
+</vector>

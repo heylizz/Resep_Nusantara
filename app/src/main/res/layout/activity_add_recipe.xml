@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:textColor="@color/black"
+    android:background="?android:windowBackground">
+
+    <!-- tombol X di kiri atas -->
+    <ImageButton
+        android:id="@+id/btnClose"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/circle_outline"
+        android:src="@drawable/ic_close"
+        android:contentDescription="Tutup"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        app:tint="?attr/colorOnSurface"/>
+
+    <!-- tombol Terbitkan -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnPublish"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:background="@drawable/btn_publish_orange"
+        android:backgroundTint="@null"
+        android:text="TERBITKAN"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        android:paddingHorizontal="14dp"
+        android:includeFontPadding="false"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="16dp"/>
+
+    <!-- area kamera -->
+    <FrameLayout
+        android:id="@+id/frameCamera"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="28dp"
+        android:background="@drawable/circle_outline"
+        app:layout_constraintTop_toBottomOf="@id/btnClose"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/icCamera"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_gravity="center"
+            android:contentDescription="Foto Resep"
+            android:src="@drawable/ic_camera"
+            app:tint="?attr/colorOnSurface"/>
+    </FrameLayout>
+
+    <!-- label foto resep -->
+    <TextView
+        android:id="@+id/tvFotoResep"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tambahkan Foto Resep"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/frameCamera"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp"/>
+
+    <!-- konten scrollable -->
+    <ScrollView
+        android:id="@+id/scrollContent"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toBottomOf="@id/tvFotoResep"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <!-- Judul -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Judul [Wajib] "
+                android:textStyle="bold"
+                android:textSize="15sp"/>
+
+            <EditText
+                android:id="@+id/inputJudul"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Sup Ayam Favorit"
+                android:background="@null"
+                android:paddingTop="10dp"
+                android:textSize="16sp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E6E0DA"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="14dp"/>
+
+            <!-- Kategori (Dropdown/Spinner) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kategori Resep"
+                android:textStyle="bold"
+                android:textSize="15sp"/>
+
+            <Spinner
+                android:id="@+id/spinnerKategori"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/button_outline"
+                android:dropDownVerticalOffset="10dp"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="8dp"
+                android:spinnerMode="dropdown" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E6E0DA"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="14dp"/>
+
+
+            <!-- Bahan -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bahan-bahan"
+                android:textStyle="bold"
+                android:textSize="15sp"/>
+
+            <EditText
+                android:id="@+id/inputBahan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="[Wajib]"
+                android:background="@null"
+                android:paddingTop="10dp"
+                android:textSize="14sp"
+                android:minLines="2"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E6E0DA"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="14dp"/>
+
+            <!-- Langkah -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Langkah"
+                android:textStyle="bold"
+                android:textSize="15sp"/>
+
+            <EditText
+                android:id="@+id/inputLangkah"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="[Wajib]"
+                android:background="@null"
+                android:paddingTop="10dp"
+                android:textSize="14sp"
+                android:minLines="3"/>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
